@@ -17,4 +17,3 @@ A simple AI-powered assignment grader using Streamlit for UI, FastAPI for backen
 - `main.py`: FastAPI backend
 - `ui.py`: Streamlit UI
 - `requirements.txt`: Python dependencies
-- `.github/copilot-instructions.md`: Copilot instructions
